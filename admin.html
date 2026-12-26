@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>教師後台管理｜班級網站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <span class="brand-badge">管</span>
+        <span class="brand-text">
+          <span>班級網站後台管理</span>
+          <small>變更可一鍵發佈至 GitHub Pages</small>
+        </span>
+      </a>
+      <div style="display:flex;gap:0.55rem;flex-wrap:wrap;align-items:center">
+        <a href="index.html" class="btn btn-outline btn-sm">← 返回前台網站</a>
+        <button id="exportJsonBtn" class="btn btn-outline btn-sm">匯出 JSON</button>
+        <label class="btn btn-outline btn-sm" style="cursor:pointer">
+          匯入 JSON
+          <input type="file" id="importJsonInput" accept=".json" hidden />
+        </label>
+        <button id="publishGithubBtn" class="btn btn-primary btn-sm">☁️ 儲存並發佈到 GitHub</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-shell">
+    <!-- GitHub Connection Card -->
+    <section class="card" style="margin-bottom:1.5rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.8rem;margin-bottom:1rem">
+        <div>
+          <h2 style="margin:0;font-size:1.2rem">🔐 GitHub 雲端發佈設定</h2>
+          <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--ink-muted)">
+            Token 僅儲存在您目前的瀏覽器 <code>localStorage</code> 中，不會上傳至公開程式碼。
+          </p>
+        </div>
+        <div id="ghStatusBadge" class="badge">尚未連線</div>
+      </div>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label for="ghOwner">GitHub 使用者 / 組織名稱 (Owner)</label>
+          <input id="ghOwner" placeholder="例如：your-username" />
+        </div>
+        <div class="form-group">
+          <label for="ghRepo">Repository 名稱</label>
+          <input id="ghRepo" placeholder="例如：class-website" />
+        </div>
+        <div class="form-group">
+          <label for="ghBranch">分支名稱 (Branch)</label>
+          <input id="ghBranch" value="main" />
+        </div>
+        <div class="form-group">
+          <label for="ghToken">GitHub Fine-grained PAT (需有 Contents: Read &amp; Write 權限)</label>
+          <input id="ghToken" type="password" placeholder="github_pat_..." />
+        </div>
+      </div>
+
+      <div style="display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1rem">
+        <button id="saveGhConfigBtn" class="btn btn-outline btn-sm">儲存連線設定</button>
+        <button id="loadFromGhBtn" class="btn btn-outline btn-sm">從 GitHub 重新載入最新資料</button>
+        <button id="clearGhTokenBtn" class="btn btn-danger btn-sm">清除此瀏覽器的 Token</button>
+      </div>
+    </section>
+
+    <div class="admin-grid">
+      <aside class="admin-sidebar" id="adminTabs">
+        <button class="admin-nav-btn active" data-tab="siteInfo">🏫 基本資料</button>
+        <button class="admin-nav-btn" data-tab="announcements">📢 班級公告</button>
+        <button class="admin-nav-btn" data-tab="homework">📓 每日聯絡簿</button>
+        <button class="admin-nav-btn" data-tab="schedule">🗓️ 課表與行事曆</button>
+        <button class="admin-nav-btn" data-tab="albums">📸 Google Drive 相簿</button>
+        <button class="admin-nav-btn" data-tab="honors">🏆 榮譽榜</button>
+      </aside>
+
+      <section class="card" id="adminPanel"></section>
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Local databases & temporary files
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+__pycache__/
+*.pyc
+.DS_Store
