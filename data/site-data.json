@@ -1,0 +1,191 @@
+{
+  "siteInfo": {
+    "className": "五年信班",
+    "subtitle": "向陽而生的快樂學習園地",
+    "schoolName": "新豐國小",
+    "teacherName": "林老師",
+    "academicYear": "115 學年度",
+    "motto": "保持好奇、彼此尊重、每天進步一點點。",
+    "contactEmail": "class6a@example.edu.tw",
+    "footerNote": "本網站由班級導師維護，相簿連結至 Google Drive 班級雲端資料夾。"
+  },
+  "driveConfig": {
+    "mode": "apiKey",
+    "apiKey": "",
+    "appsScriptUrl": "",
+    "maxPhotosPerAlbum": 40
+  },
+  "albums": [
+    {
+      "id": "album-sports-day",
+      "title": "秋季校慶運動會",
+      "date": "2026-11-14",
+      "category": "校園活動",
+      "description": "大隊接力奪得全年級亞軍！大家揮灑汗水、互相加油的熱血時刻。",
+      "folderId": "",
+      "coverUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "album-science-fair",
+      "title": "自然科水火箭實驗",
+      "date": "2026-10-22",
+      "category": "課程學習",
+      "description": "分組設計氣壓與尾翼角度，操場上的每一次發射都充滿驚呼聲。",
+      "folderId": "",
+      "coverUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "id": "album-field-trip",
+      "title": "生態探索校外教學",
+      "date": "2026-09-28",
+      "category": "校外教學",
+      "description": "走進濕地生態園區，觀察水鳥、紅樹林與潮間帶生物。",
+      "folderId": "",
+      "coverUrl": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "下週三校外教學行前提醒（請準時集合）",
+      "date": "2026-12-24",
+      "category": "重要通知",
+      "pinned": true,
+      "content": "請同學當天穿著班服與運動鞋，自備水壺、輕便雨衣、防蚊液與個人健保卡。早上 7:50 於教室準時點名出發，預計下午 15:40 返校。"
+    },
+    {
+      "id": "ann-2",
+      "title": "期末考範圍與複習進度表已公布",
+      "date": "2026-12-20",
+      "category": "課業提醒",
+      "pinned": false,
+      "content": "本次期末評量範圍涵蓋國語第 8-14 課、數學第 6-10 單元、自然第 3-4 單元。請同學善用課後時間複習習作錯題。"
+    },
+    {
+      "id": "ann-3",
+      "title": "冬季保暖與教室通風注意事項",
+      "date": "2026-12-15",
+      "category": "生活常規",
+      "pinned": false,
+      "content": "近期早晚溫差大，請同學採洋蔥式穿搭，並記得在衣物標籤寫上座號與姓名，避免遺失。"
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw-1",
+      "date": "2026-12-25",
+      "subject": "國語",
+      "title": "第 13 課生字語詞簿（乙本）＋ 造句 3 題",
+      "dueDate": "2026-12-28",
+      "note": "請注意字體工整，造句需至少 15 字。"
+    },
+    {
+      "id": "hw-2",
+      "date": "2026-12-25",
+      "subject": "數學",
+      "title": "數學習作 P.74 - P.76（比例與比值）",
+      "dueDate": "2026-12-28",
+      "note": "應用題請寫出完整算式與答。"
+    },
+    {
+      "id": "hw-3",
+      "date": "2026-12-25",
+      "subject": "英語",
+      "title": "Unit 5 單字聽讀練習 15 分鐘",
+      "dueDate": "2026-12-29",
+      "note": "請家長協助於聯絡簿簽名確認。"
+    },
+    {
+      "id": "hw-4",
+      "date": "2026-12-25",
+      "subject": "綜合",
+      "title": "攜帶剪刀、膠水與舊雜誌（製作新年願景卡）",
+      "dueDate": "2026-12-30",
+      "note": "下週二綜合課使用。"
+    }
+  ],
+  "schedule": {
+    "periods": [
+      { "label": "第一節", "time": "08:40 - 09:20" },
+      { "label": "第二節", "time": "09:30 - 10:10" },
+      { "label": "第三節", "time": "10:30 - 11:10" },
+      { "label": "第四節", "time": "11:20 - 12:00" },
+      { "label": "第五節", "time": "13:20 - 14:00" },
+      { "label": "第六節", "time": "14:10 - 14:50" },
+      { "label": "第七節", "time": "15:05 - 15:45" }
+    ],
+    "days": {
+      "週一": ["國語", "數學", "英語", "社會", "自然", "自然", "綜合"],
+      "週二": ["數學", "國語", "體育", "音樂", "美勞", "美勞", "綜合"],
+      "週三": ["國語", "英語", "數學", "彈性", "—", "—", "—"],
+      "週四": ["數學", "國語", "自然", "社會", "體育", "本土語", "閱讀"],
+      "週五": ["國語", "社會", "電腦", "電腦", "數學", "班會", "社團"]
+    }
+  },
+  "events": [
+    {
+      "id": "evt-1",
+      "date": "2026-12-30",
+      "title": "新年願景卡發表會",
+      "location": "五年信班教室",
+      "type": "班級活動"
+    },
+    {
+      "id": "evt-2",
+      "date": "2027-01-01",
+      "title": "元旦放假一天",
+      "location": "全校停課",
+      "type": "國定假日"
+    },
+    {
+      "id": "evt-3",
+      "date": "2027-01-12",
+      "title": "期末定期評量（國語、自然、英語）",
+      "location": "各班教室",
+      "type": "重要考試"
+    },
+    {
+      "id": "evt-4",
+      "date": "2027-01-13",
+      "title": "期末定期評量（數學、社會）",
+      "location": "各班教室",
+      "type": "重要考試"
+    },
+    {
+      "id": "evt-5",
+      "date": "2027-01-20",
+      "title": "休業式與大掃除",
+      "location": "活動中心 / 教室",
+      "type": "全校活動"
+    }
+  ],
+  "honors": [
+    {
+      "id": "hon-1",
+      "title": "校慶大隊接力全年級亞軍",
+      "student": "五年信班全體同學",
+      "date": "2026-11-14",
+      "category": "團體榮譽",
+      "description": "展現絕佳默契與永不放棄的運動家精神！",
+      "imageUrl": ""
+    },
+    {
+      "id": "hon-2",
+      "title": "市級科學展覽優等獎",
+      "student": "陳小宇、林小萱、張小豪",
+      "date": "2026-11-02",
+      "category": "競賽佳績",
+      "description": "作品《太陽能淨水裝置的效率探討》獲得評審一致肯定。",
+      "imageUrl": ""
+    },
+    {
+      "id": "hon-3",
+      "title": "班級閱讀小達人（12 月）",
+      "student": "王小晴、黃小軒、李小恩",
+      "date": "2026-12-18",
+      "category": "學習楷模",
+      "description": "本月累積閱讀課外書籍超過 12 本，並完成精彩讀書心得。",
+      "imageUrl": ""
+    }
+  ]
+}
